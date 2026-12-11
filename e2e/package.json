@@ -4,7 +4,7 @@
   "type": "module",
   "devDependencies": {
     "@types/bun": "latest",
-    "playwright": "1.65.1",
+    "playwright": "1.65.2",
     "tuistory": "0.12.0"
   }
 }
