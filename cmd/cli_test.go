@@ -259,6 +259,10 @@ func TestWriteReviewOutput(t *testing.T) {
 	})
 
 	t.Run("file write error returns error", func(t *testing.T) {
+		if os.Geteuid() == 0 {
+			t.Skip("root bypasses file permission checks")
+		}
+
 		// Create a read-only directory to cause a permission error
 		tmpDir := t.TempDir()
 		readOnlyDir := filepath.Join(tmpDir, "readonly")
