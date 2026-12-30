@@ -1,5 +1,7 @@
 [settings]
 minimum_release_age = "3d"
+lockfile = true
+lockfile_platforms = ["linux-x64", "linux-arm64", "macos-arm64"]
 
 [tools]
 go = "1.27.3"
